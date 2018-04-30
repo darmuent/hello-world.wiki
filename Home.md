@@ -1,1 +1,1 @@
-# Welcome to the hello-world wiki!
+Willkommen zu diesem Demo-Wiki!
